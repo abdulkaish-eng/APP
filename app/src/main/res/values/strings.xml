@@ -1,0 +1,29 @@
+<resources>
+    <string name="app_name">PulseDeck</string>
+    <string name="brand_title">PULSEDECK</string>
+    <string name="deck_a_label">DECK A</string>
+    <string name="deck_b_label">DECK B</string>
+    <string name="tab_mixer">MIXER</string>
+    <string name="tab_fx">FX</string>
+    <string name="tab_loops">LOOPS</string>
+    <string name="btn_play">PLAY</string>
+    <string name="btn_cue">CUE</string>
+    <string name="btn_sync">SYNC</string>
+    <string name="btn_key_lock">KEY</string>
+    <string name="action_library">Track Library</string>
+    <string name="action_settings">Console Settings</string>
+    <string name="action_import_audio">Import Local Audio</string>
+    <string name="label_crossfader">CROSSFADER</string>
+    <string name="label_master">MASTER</string>
+    <string name="label_low">LOW</string>
+    <string name="label_mid">MID</string>
+    <string name="label_high">HI</string>
+    <string name="label_filter">FILTER</string>
+    <string name="label_echo">ECHO</string>
+    <string name="label_reverb">REVERB</string>
+    <string name="label_flanger">FLANGER</string>
+    <string name="load_deck_a">LOAD A</string>
+    <string name="load_deck_b">LOAD B</string>
+    <string name="no_midi_devices">No MIDI controller connected</string>
+    <string name="import_hint">Load MP3, WAV, FLAC, M4A or OGG directly from device</string>
+</resources>

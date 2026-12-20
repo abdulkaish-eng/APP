@@ -1,0 +1,6 @@
+{
+  "name": "PulseDeck",
+  "description": "Dual-deck mobile DJ mixer with real-time low-latency PCM audio engine, 3-band EQ, beat sync, scrolling waveforms, FX, loops, and local audio import.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
